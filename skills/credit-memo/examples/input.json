@@ -1,0 +1,13 @@
+{
+  "lines": [
+    {
+      "name": "Returned seat",
+      "amount": 20
+    },
+    {
+      "name": "Tax",
+      "amount": 2
+    }
+  ],
+  "total": 22
+}
